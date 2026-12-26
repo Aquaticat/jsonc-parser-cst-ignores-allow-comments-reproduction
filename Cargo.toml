@@ -1,0 +1,8 @@
+[package]
+name = "reproduction"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+jsonc-parser = { version = "=0.34.2", features = ["cst"] }
